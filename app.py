@@ -414,14 +414,13 @@ def plot_monthly_charges_boxplot(df):
 
 st.sidebar.markdown("""
 <div class="brand-box">
-    <div class="brand-title">TELCO CHURN</div>
-    <div class="brand-subtitle">Retention Portal v2</div>
+    <div class="brand-title" style="font-size: 1.1rem !important; line-height: 1.3;">Customer Churn Analysis Dashboard</div>
 </div>
 """, unsafe_allow_html=True)
 
 st.sidebar.markdown("""
 <div class="sidebar-desc">
-    This executive workspace visualizes key metrics and predictors of churn for Telco subscribers. Slice features below for targeted analysis.
+    Interactive dashboard for analyzing customer churn patterns, identifying at-risk customers, and generating actionable business insights using the Telco Customer Churn dataset.
 </div>
 """, unsafe_allow_html=True)
 
